@@ -6,7 +6,7 @@
 #
 # The base image is pinned so a rebuild of an old tag produces the same image,
 # and so Dependabot can propose the upgrade rather than it arriving unannounced.
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates && \
     adduser -D -g '' appuser
 
